@@ -8,7 +8,10 @@ export default defineConfig({
     {
       name: "tracelens-assets",
       buildStart() {
-        if (!existsSync("web/public/wasm/tracelens.wasm"))
+        if (
+          !existsSync("web/public/wasm/tracelens.js") ||
+          !existsSync("web/public/wasm/tracelens.wasm")
+        )
           throw new Error(
             "Build the real C++ WebAssembly engine first: npm run build:wasm",
           );
