@@ -123,4 +123,4 @@ Initial publication encountered a Pages permission failure and, on a later attem
 3. Build and test the investigation interface.
 4. Automate verification and publish the portfolio demo.
 
-Created with AI assistance. The repository keeps implementation choices, test coverage, and limitations explicit so the work can be reviewed and explained.
+I specified and directed TraceLens and reviewed the output; AI tools wrote most of the code. The repository keeps implementation choices, test coverage, and limitations explicit so the work can be reviewed and explained.
